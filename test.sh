@@ -1,3 +1,4 @@
+node test-node-version.js
 node src/index.js
 node src/index.js "    .[  [] [   ] []    ] "
 node src/index.js "    .a[  [] [   ] []    ] "

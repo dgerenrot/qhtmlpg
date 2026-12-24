@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 
+require('./utils/check_node_version')(process.versions.node);
+
 var fs = require('fs');
 var path = require('path');
 var err = require('./utils/err').err;
