@@ -1,6 +1,6 @@
 {
   "name": "qhtmlpg",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "bin": "./src/index.js",
   "description": "Quickly specify the structure of your HTML page on the command line. Brackets determine the nesting of the tags. The correct doctype and a default HEAD template is also included.",
   "main": "./src/index.js",
@@ -11,6 +11,9 @@
     "type": "git",
     "url": "git+https://github.com/dgerenrot/qhtmlpg.git"
   },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
   "author": "Dmitry Gerenrot (dgerenrot@gmail.com)",
   "license": "ISC",
   "bugs": {
@@ -18,6 +21,6 @@
   },
   "homepage": "https://github.com/dgerenrot/qhtmlpg#readme",
   "dependencies": {
-    "nopt": "^3.0.6"
+    "nopt": "^10.0.1"
   }
 }
