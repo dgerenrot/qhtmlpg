@@ -1,6 +1,6 @@
 {
   "name": "qhtmlpg",
-  "version": "1.0.15",
+  "version": "2.0.0",
   "bin": "./src/index.js",
   "description": "Quickly specify the structure of your HTML page on the command line. Brackets determine the nesting of the tags. The correct doctype and a default HEAD template is also included.",
   "main": "./src/index.js",
